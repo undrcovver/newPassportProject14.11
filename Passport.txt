@@ -1,0 +1,2 @@
+Name: Yehor	Surname: Tenetko	Otchestvo: Pavlovich	Date of birth: 2009|9|14	Date of issue: 2024|9|22	Date of expire: 2028|9|22
+MRZ: 891323	Chip: 1	Country: Ukraine	Pages: 16	Visa: 0
